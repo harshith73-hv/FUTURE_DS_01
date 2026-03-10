@@ -1,0 +1,9 @@
+Retail Sales Dashboard – Key Insights
+
+1. Technology category generates the highest revenue.
+
+2. West region contributes the most to overall sales.
+
+3. Sales fluctuate across different months indicating seasonal trends.
+
+4. A small number of products contribute significantly to total revenue.
